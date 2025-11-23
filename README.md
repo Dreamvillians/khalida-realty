@@ -1,73 +1,130 @@
-# Welcome to your Lovable project
+<div align="center">
 
-## Project info
+  <!-- OPTIONAL: Add a logo image here -->
+  <!-- <img src="./public/logo.png" alt="Khalida Realty Logo" width="150" /> -->
 
-**URL**: https://lovable.dev/projects/01c8b3e4-9337-45a4-a072-c8f6d27bfd5e
+  # 🗝️ Khalida Realty
 
-## How can I edit this code?
+  **Timeless Properties. Enduring Value.**
+  
+  _Connecting people with homes that build a legacy._
 
-There are several ways of editing your application.
+  [View Repository](https://github.com/Dreamvillians/khalida-realty) | [Report Bug](https://github.com/Dreamvillians/khalida-realty/issues)
 
-**Use Lovable**
+  ![React](https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61DAFB)
+  ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+  ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+  ![Supabase](https://img.shields.io/badge/Supabase-181818?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
+  ![Leaflet](https://img.shields.io/badge/Maps-Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white)
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/01c8b3e4-9337-45a4-a072-c8f6d27bfd5e) and start prompting.
+</div>
 
-Changes made via Lovable will be committed automatically to this repo.
+---
 
-**Use your preferred IDE**
+## 🏠 About The Project
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+**Khalida Realty** is a modern real estate marketplace designed to streamline the property buying, selling, and renting process. Built with a focus on elegance and performance, the platform offers a seamless experience for both potential homeowners and real estate agents.
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+The application replaces cluttered property listings with a clean, visual-first interface, allowing users to find their dream home through intuitive filtering and immersive property details.
 
-Follow these steps:
+### ✨ Key Features
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+*   **🔎 Smart Property Search:** Advanced filtering by location, price range, property type, and amenities (e.g., Pool, Gym, Solar).
+*   **🖼️ Immersive Galleries:** High-resolution image sliders and layout previews for every listing.
+*   **🗺️ Interactive Map View:** Browse properties geographically to find the perfect neighborhood.
+*   **📝 Agent Connectivity:** Integrated contact forms and WhatsApp links for instant inquiries.
+*   **📱 Responsive Design:** A fully fluid mobile experience, allowing users to browse listings on the go.
+*   **🔑 Admin Dashboard:** (If applicable) A CMS for agents to upload listings, manage statuses (Sold/Rent), and track leads.
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+---
 
-# Step 3: Install the necessary dependencies.
-npm i
+## 📸 Property Preview
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+<!-- REPLACE THESE PATHS WITH ACTUAL SCREENSHOTS -->
+<!-- 
+| Home Page | Listing Details |
+|:---:|:---:|
+| ![Home](path/to/home.png) | ![Listing](path/to/listing.png) |
+-->
 
-**Edit a file directly in GitHub**
+*(Add screenshots of the hero search bar and a single property page here)*
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+---
 
-**Use GitHub Codespaces**
+## 🛠️ Tech Stack
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+*   **Frontend:** [React](https://reactjs.org/)
+*   **Build Tool:** [Vite](https://vitejs.dev/)
+*   **Styling:** [Tailwind CSS](https://tailwindcss.com/)
+*   **UI Components:** [Shadcn UI](https://ui.shadcn.com/)
+*   **Backend/DB:** [Supabase](https://supabase.com/) (For listing data and auth)
+*   **Maps:** [Leaflet](https://leafletjs.com/) or [Google Maps API](https://developers.google.com/maps)
+*   **Icons:** [Lucide React](https://lucide.dev/)
 
-## What technologies are used for this project?
+---
 
-This project is built with:
+## 🚀 Getting Started
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+To set up the agency locally:
 
-## How can I deploy this project?
+### Prerequisites
 
-Simply open [Lovable](https://lovable.dev/projects/01c8b3e4-9337-45a4-a072-c8f6d27bfd5e) and click on Share -> Publish.
+*   Node.js (v16+)
+*   npm or yarn
 
-## Can I connect a custom domain to my Lovable project?
+### Installation
 
-Yes, you can!
+1.  **Clone the repository**
+    ```bash
+    git clone https://github.com/Dreamvillians/khalida-realty.git
+    ```
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+2.  **Navigate to the directory**
+    ```bash
+    cd khalida-realty
+    ```
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+3.  **Install dependencies**
+    ```bash
+    npm install
+    ```
+
+4.  **Configure Environment**
+    Create a `.env` file for your database connection:
+    ```env
+    VITE_SUPABASE_URL=your_url
+    VITE_SUPABASE_ANON_KEY=your_key
+    ```
+
+5.  **Open the doors**
+    ```bash
+    npm run dev
+    ```
+
+6.  Navigate to `http://localhost:5173` to browse listings.
+
+---
+
+## 🤝 Contributing
+
+We welcome contributions to improve the property search experience.
+
+1.  Fork the Project
+2.  Create your Feature Branch (`git checkout -b feature/MortgageCalculator`)
+3.  Commit your Changes (`git commit -m 'Add MortgageCalculator'`)
+4.  Push to the Branch (`git push origin feature/MortgageCalculator`)
+5.  Open a Pull Request
+
+---
+
+## 📄 License
+
+Distributed under the MIT License. See `LICENSE` for more information.
+
+---
+
+## 📬 Contact
+
+**Dreamvillians** - [GitHub Profile](https://github.com/Dreamvillians)
+
+Project Link: [https://github.com/Dreamvillians/khalida-realty](https://github.com/Dreamvillians/khalida-realty)
